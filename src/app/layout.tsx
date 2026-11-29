@@ -5,7 +5,7 @@ import { StoreProvider } from "@/components/Store";
 import { Shell } from "@/components/Shell";
 export const metadata: Metadata = {
   title: "Ztratil–Našel | Každá věc má cestu domů",
-  description: "Demonstrační aplikace pro ztráty a nálezy v Praze.",
+  description: "Hlášení ztracených a nalezených věcí a zvířat na území Prahy.",
 };
 export default function RootLayout({
   children,

@@ -4,8 +4,12 @@ import { ArrowRight, FolderHeart } from "lucide-react";
 import { useStore } from "@/components/Store";
 import { CaseCard } from "@/components/CaseCard";
 import { findMatches } from "@/lib/matching";
+import { SharedCases } from "@/components/SharedCases";
 export default function MyCases() {
   const store = useStore();
+  if (store.mode === "shared") return <SharedCases />;
+  if (!store.ready)
+    return <main className="content-page">Načítám případy…</main>;
   const own = store.data.cases.filter((c) => c.owner === "demo-user");
   return (
     <main className="content-page">

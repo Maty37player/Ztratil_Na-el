@@ -6,6 +6,7 @@ import {
   Umbrella,
   Gem,
   Smartphone,
+  PawPrint,
 } from "lucide-react";
 import { PublicCase } from "@/lib/types";
 export function ItemIcon({
@@ -28,6 +29,8 @@ export function ItemIcon({
               : Headphones
             : item.category === "Oblečení a doplňky"
               ? Umbrella
-              : Gem;
+              : item.category === "Zvířata"
+                ? PawPrint
+                : Gem;
   return <Icon size={size} strokeWidth={1.5} />;
 }

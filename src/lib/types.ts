@@ -4,6 +4,7 @@ export const categories = [
   "Elektronika",
   "Peněženky",
   "Oblečení a doplňky",
+  "Zvířata",
   "Ostatní",
 ] as const;
 export type Category = (typeof categories)[number];
@@ -17,6 +18,7 @@ export interface PublicCase {
   description: string;
   location: string;
   coordinates: [number, number];
+  radius?: number;
   date: string;
   photo?: string;
   owner: string;
@@ -49,7 +51,7 @@ export const dateLabel = (date: string) =>
   new Intl.DateTimeFormat("cs-CZ", { day: "numeric", month: "long" }).format(
     new Date(date + "T12:00:00"),
   );
-export const today = () => {
-  const d = new Date();
-  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
-};
+export const today = () =>
+  new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Prague" }).format(
+    new Date(),
+  );

@@ -15,9 +15,16 @@ import { useStore } from "./Store";
 import { ItemIcon } from "./ItemIcon";
 import { CaseCard } from "./CaseCard";
 import { dateLabel } from "@/lib/types";
-import { findMatches } from "@/lib/matching";
+import { findMatches, findSharedMatches } from "@/lib/matching";
+import { SharedCaseActions } from "./SharedCases";
 const Map = dynamic(() => import("./Map"), { ssr: false });
-export function CaseDetail({ id }: { id: string }) {
+export function CaseDetail({
+  id,
+  suggestedLoss,
+}: {
+  id: string;
+  suggestedLoss?: string;
+}) {
   const store = useStore(),
     [claiming, setClaiming] = useState(false),
     [finder, setFinder] = useState(false),
@@ -30,15 +37,30 @@ export function CaseDetail({ id }: { id: string }) {
       <main className="content-page">
         <h1>Případ nebyl nalezen</h1>
         <p>Mohl být odstraněn při obnovení dema.</p>
-        <Link href="/">Zpět na přehled</Link>
+        <Link href="/nastenka">Zpět na přehled</Link>
       </main>
     );
-  const matches = findMatches(item, store.data.cases),
+  const isShared = store.mode === "shared";
+  const own = store.shared?.account?.id === item.owner;
+  const sharedMatches = own
+    ? findSharedMatches(item, store.data.cases).filter(
+        (match) =>
+          !store.shared?.requests.some(
+            (request) =>
+              request.status === "declined" &&
+              request.foundId ===
+                (item.kind === "found" ? item.id : match.item.id) &&
+              request.lostId ===
+                (item.kind === "lost" ? item.id : match.item.id),
+          ),
+      )
+    : [];
+  const matches = isShared ? [] : findMatches(item, store.data.cases),
     claims = store.data.claims.filter((c) => c.caseId === id),
     pending = claims.some((c) => c.status === "pending");
   return (
     <main className="content-page">
-      <Link className="back-link" href="/">
+      <Link className="back-link" href="/nastenka">
         <ArrowLeft size={16} />
         Zpět na přehled
       </Link>
@@ -60,15 +82,18 @@ export function CaseDetail({ id }: { id: string }) {
               alt={`Přiložená fotografie: ${item.title}`}
             />
           )}
-          <div className="detail-map">
-            <Map items={[item]} selected={item.id} />
-          </div>
+          {!isShared && (
+            <div className="detail-map">
+              <Map items={[item]} selected={item.id} />
+            </div>
+          )}
         </section>
         <section className="detail-info">
           <p className="eyebrow">{item.category}</p>
           <h1>{item.title}</h1>
           <span className="status-pill">
-            {item.status === "Aktivní" && matches.length
+            {item.status === "Aktivní" &&
+            (matches.length || sharedMatches.length)
               ? "Možná shoda"
               : item.status}
           </span>
@@ -76,6 +101,7 @@ export function CaseDetail({ id }: { id: string }) {
             <span>
               <MapPin size={17} />
               {item.location}
+              {item.radius && ` · oblast ${item.radius} m`}
             </span>
             <span>
               <CalendarDays size={17} />
@@ -88,12 +114,25 @@ export function CaseDetail({ id }: { id: string }) {
             Poloha je přibližná lokalita hlášení. Nejde o živé sledování
             předmětu ani místo jeho úschovy.
           </p>
-          {item.kind === "found" && item.status !== "Vyřešeno" && !pending && (
-            <button className="primary" onClick={() => setClaiming(!claiming)}>
-              Tohle by mohlo být moje <ArrowRight size={18} />
-            </button>
+          {isShared && (
+            <SharedCaseActions
+              key={item.id}
+              item={item}
+              suggestedLoss={suggestedLoss}
+            />
           )}
-          {claiming && !pending && (
+          {!isShared &&
+            item.kind === "found" &&
+            item.status !== "Vyřešeno" &&
+            !pending && (
+              <button
+                className="primary"
+                onClick={() => setClaiming(!claiming)}
+              >
+                Tohle by mohlo být moje <ArrowRight size={18} />
+              </button>
+            )}
+          {!isShared && claiming && !pending && (
             <form
               className="claim-form"
               onSubmit={(e) => {
@@ -181,7 +220,7 @@ export function CaseDetail({ id }: { id: string }) {
               </div>
             </div>
           ))}
-          {item.kind === "found" && (
+          {!isShared && item.kind === "found" && (
             <div className="simulation">
               <p>
                 <ShieldCheck size={18} />
@@ -234,24 +273,50 @@ export function CaseDetail({ id }: { id: string }) {
           )}
         </section>
       </div>
-      <section className="matches-section">
-        <h2>
-          Možné shody <span>{matches.length}</span>
-        </h2>
-        <p className="muted">
-          Orientační podobnost podle kategorie, slov, vzdálenosti a data. Skóre
-          není pravděpodobnost vlastnictví.
-        </p>
-        {matches.length ? (
-          <div className="my-grid">
-            {matches.map((m) => (
-              <CaseCard key={m.item.id} item={m.item} score={m.score} />
-            ))}
-          </div>
-        ) : (
-          <p>Žádná vhodná shoda. Nová hlášení se porovnají automaticky.</p>
-        )}
-      </section>
+      {isShared && own && (
+        <section className="matches-section">
+          <h2>Možné shody</h2>
+          {sharedMatches.length ? (
+            <div className="match-list">
+              {sharedMatches.map((match) => (
+                <Link
+                  className="match-row"
+                  key={match.item.id}
+                  href={`/pripady/${match.item.id}${item.kind === "lost" ? `?ztrata=${item.id}` : ""}`}
+                >
+                  <span>
+                    <strong>{match.item.title}</strong>
+                    <small>{match.reasons.join(" · ")}</small>
+                  </span>
+                  <ArrowRight size={17} />
+                </Link>
+              ))}
+            </div>
+          ) : (
+            <p className="muted">Zatím tu není vhodná shoda.</p>
+          )}
+        </section>
+      )}
+      {!isShared && (
+        <section className="matches-section">
+          <h2>
+            Možné shody <span>{matches.length}</span>
+          </h2>
+          <p className="muted">
+            Orientační podobnost podle kategorie, slov, vzdálenosti a data.
+            Skóre není pravděpodobnost vlastnictví.
+          </p>
+          {matches.length ? (
+            <div className="my-grid">
+              {matches.map((m) => (
+                <CaseCard key={m.item.id} item={m.item} score={m.score} />
+              ))}
+            </div>
+          ) : (
+            <p>Žádná vhodná shoda. Nová hlášení se porovnají automaticky.</p>
+          )}
+        </section>
+      )}
     </main>
   );
 }
