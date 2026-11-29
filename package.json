@@ -6,7 +6,9 @@
     "dev": "next dev --hostname 127.0.0.1",
     "build": "next build",
     "start": "next start --hostname 127.0.0.1",
-    "typecheck": "tsc --noEmit",
+    "setup:lan": "node scripts/setup-lan.mjs",
+    "start:lan": "node scripts/start-lan.mjs",
+    "typecheck": "next typegen && tsc --noEmit",
     "lint": "eslint .",
     "test": "tsx --test tests/*.test.ts",
     "postinstall": "node scripts/copy-map-worker.mjs",
@@ -16,7 +18,7 @@
   "dependencies": {
     "lucide-react": "^0.468.0",
     "maplibre-gl": "^6.14.0",
-    "next": "^16.0.0",
+    "next": "^16.4.5",
     "react": "^19.2.0",
     "react-dom": "^19.2.0"
   },
@@ -26,7 +28,7 @@
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
     "eslint": "^9.0.0",
-    "eslint-config-next": "^16.0.0",
+    "eslint-config-next": "^16.4.5",
     "prettier": "^3.9.10",
     "tailwindcss": "^4.1.0",
     "tsx": "^4.20.0",

@@ -9,6 +9,6 @@
 
 ## Ukázka na jednom počítači
 
-1. Stáhněte [ověřenou vývojovou verzi](https://github.com/Maty37player/ztratil_nasel_dev/tree/22f199765c74738a6a0c5277de91909a018fea19) a na Windows s Node.js 22.13+ spusťte `Spustit-pro-dva.cmd`. Otevřete `http://localhost:3107` ve dvou kartách a přihlaste účty `honza` a `franta`. Spouštěč připraví místní hesla v `.env.zn-local`.
+1. Stáhněte [školní vydání výstupu 1](https://github.com/Maty37player/Ztratil_Na-el/tree/vystup-1) a na Windows s Node.js 22.13+ spusťte `Spustit-pro-dva.cmd`. Otevřete `http://localhost:3107` ve dvou kartách a přihlaste účty `honza` a `franta`. Spouštěč připraví místní hesla v `.env.zn-local`.
 2. Jako Honza zvolte **Našel jsem** a jako Franta **Ztratil jsem**. V obou případech zadejte **Samsung Galaxy A52**, kategorii **Elektronika** a například popis „Černý telefon v průhledném krytu“. Zvolte **Anděl, Praha 5**, oblast 250 m a stejné datum. K nálezu přidejte smyšlený neveřejný poznávací detail.
 3. Po zveřejnění druhého hlášení si pod nadpisem **Možné shody** přečtěte důvody u nabídnuté dvojice. Odkaz **Otevřít moje hlášení** vede na detail. Na **Nástěnce** vyhledejte `Samsung Galaxy A52`, přepněte filtr **Ztraceno** nebo **Nalezeno** a ukažte odpovídající značku na mapě.

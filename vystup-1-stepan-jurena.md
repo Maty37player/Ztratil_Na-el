@@ -24,4 +24,4 @@
 | AirPods Pro 2. generace proti 3. generaci | Bez shody | Po úpravě bez shody v obou režimech v automatickém testu. |
 | Černý a červený batoh stejného typu | Bez shody | Po úpravě bez shody v obou režimech v automatickém testu. |
 
-Na [ověřené vývojové verzi](https://github.com/Maty37player/ztratil_nasel_dev/tree/22f199765c74738a6a0c5277de91909a018fea19) prošel TypeScript, ESLint, produkční sestavení a všech 19 automatických testů. Ruční zkoušky obou členů jsou doložené jejich zápisem z 29. 11. 2026.
+Na [ověřené vývojové verzi](https://github.com/Maty37player/Ztratil_Na-el/tree/vystup-1) prošel TypeScript, ESLint, produkční sestavení a všech 19 automatických testů. Ruční zkoušky obou členů jsou doložené jejich zápisem z 29. 11. 2026.
