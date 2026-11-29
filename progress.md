@@ -4,6 +4,7 @@ Aktualizováno 29. 11. 2026. Přehled popisuje aktuální vývojovou verzi `ztra
 
 ## Deník změn
 
+- **29. 11. 2026** — Fotky ztrát i nálezů se zobrazují přímo na kartách nástěnky. Klepnutím na náhled se otevře detail. Když fotka chybí nebo se nenačte, zobrazí se ikona kategorie. Náhledy jsme ověřili v prohlížeči na mobilní i desktopové šířce, v lokálním demu i ve sdíleném režimu. Prošly také kontroly TypeScriptu, lint, build a všech 15 testů. [Commit ve vývojovém repozitáři](https://github.com/Maty37player/ztratil_nasel_dev/commit/4de35cc29264cfab0b0a17e0270211f684514f93)
 - **29. 11. 2026** — V chatu Enter odešle zprávu a Shift+Enter vloží nový řádek.
 - **29. 11. 2026** — Chat zabírá většinu okna a jeho velikost je stejná bez ohledu na počet zpráv. Zprávy se posouvají uvnitř panelu a pole pro psaní zůstává dole.
 - **29. 11. 2026** — Zrušení výběru fotografie už nezavírá formulář ztráty ani nálezu. V prohlížeči jsme ověřili, že rozepsané údaje i dříve přidaná fotka zůstanou zachované a lze pokračovat na další krok.
