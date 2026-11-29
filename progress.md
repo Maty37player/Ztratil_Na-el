@@ -11,12 +11,14 @@ Aktualizováno 29. 11. 2026. Přehled popisuje aktuální vývojovou verzi `ztra
 
 ## Ověřeno
 
-- TypeScript, ESLint, produkční sestavení a 13 automatických testů včetně párování, přihlášení a průchodu od žádosti po předání.
+- TypeScript, ESLint, produkční sestavení a 15 automatických testů včetně párování, kontroly údajů hlášení, přihlášení a průchodu od žádosti po předání.
+- Lokální demo našlo ve 14 smyšlených hlášeních všechny čtyři očekávané dvojice. Ve sdíleném režimu se správně spárovala ztráta a nález stejného modelu Samsung Galaxy A52 a zobrazily se důvody shody.
 - Načtení aplikace na dvou počítačích ve stejné Wi‑Fi.
 
 ## Zbývá
 
-- Schválit a uložit školní verzi prvního výstupu, jehož rozsah tvoří formuláře, mapa a vysvětlení shody.
+- Opravit dvě ověřené chybné shody ve sdíleném režimu. Aplikace zatím navrhuje různé generace AirPods Pro a batohy stejného typu odlišné barvy jako silné shody. Po opravě doplnit obě situace do automatických testů.
+- Dokončit datový návrh a zaznamenat výsledky zkoušek párování, včetně nalezených chyb a jejich ověření po opravě. Potom schválit a uložit školní verzi prvního výstupu.
 - Pro používání mimo místní síť připravit nasazení. Sdílený režim má připravené testovací účty. Veřejná registrace a obnova hesla zatím nejsou součástí aplikace.
 - Pro napojení externích hlášení vybrat první zdroj, ověřit podmínky použití a připravit import. Tato funkce zatím není v aplikaci.
 
