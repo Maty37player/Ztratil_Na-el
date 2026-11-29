@@ -4,6 +4,8 @@ Aktualizováno 29. 11. 2026. Přehled popisuje aktuální vývojovou verzi `ztra
 
 ## Deník změn
 
+- **29. 11. 2026** — Do hlavní vývojové větve jsme sloučili nejprve výstup 1 s opravou párování rozdílných modelů a barev, potom výstup 2 s úpravami chatu a fotek. Railway teď nasazuje hlavní větev na stejné adrese. Prošlo všech 19 testů, kontrola typů, lint a sestavení. Na webu dál fungují oba testovací účty, uložený chat a zobrazení hlášení s fotkou i bez ní. [Vývojový commit](https://github.com/Maty37player/ztratil_nasel_dev/commit/5658b01475cc2ebbbb4f6009f7eed62737fc1838)
+
 - **29. 11. 2026** — V detailu hlášení má fotografie přednost. Ikona kategorie se zobrazí jen bez dostupné fotky. [Vývojový commit](https://github.com/Maty37player/ztratil_nasel_dev/commit/c2321d88482edc5adcfc0422576241f62b79243d)
 
 - **29. 11. 2026** — Párování rozlišuje generace AirPods Pro, různé modely telefonu i výslovně odlišné barvy batohu. Zkoušky potvrdily, že správná dvojice a obecněji popsaný telefon se dál mohou spárovat. V prohlížeči prošla ukázka obou formulářů, mapy, filtru a slovního vysvětlení shody. Prošly také TypeScript, lint, produkční sestavení a všech 19 automatických testů. [Ověřená vývojová verze](https://github.com/Maty37player/ztratil_nasel_dev/tree/22f199765c74738a6a0c5277de91909a018fea19) · [Soupis Matouše](vystup-1-matous-masin.md) · [Soupis Štěpána](vystup-1-stepan-jurena.md)
