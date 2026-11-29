@@ -1,0 +1,25 @@
+# Stav projektu Ztratil–Našel
+
+Aktualizováno 29. 11. 2026. Přehled popisuje aktuální vývojovou verzi `ztratil_nasel_dev`. Tento repozitář slouží ke školnímu odevzdání a jeho kód se aktualizuje při schválení výstupu.
+
+## Hotovo ve vývojové verzi
+
+- Responzivní web pro telefon a počítač s formuláři pro ztrátu a nález. Hlášení může obsahovat fotografii, datum a přibližnou oblast v Praze.
+- Pražská mapa a seznam hlášení s vyhledáváním, filtry a přepínáním zobrazení na mobilu.
+- Párování ztrát a nálezů podle kategorie, popisu, oblasti a času. Aplikace vysvětlí, proč dvojici navrhla.
+- Dva testovací účty se sdílenou databází v místní síti. Po přijetí žádosti si účty mohou psát. Potvrzení předání oběma stranami uzavře případ.
+
+## Ověřeno
+
+- TypeScript, ESLint, produkční sestavení a 13 automatických testů včetně párování, přihlášení a průchodu od žádosti po předání.
+- Načtení aplikace na dvou počítačích ve stejné Wi‑Fi.
+
+## Zbývá
+
+- Schválit a uložit školní verzi prvního výstupu, jehož rozsah tvoří formuláře, mapa a vysvětlení shody.
+- Pro používání mimo místní síť připravit nasazení. Sdílený režim má připravené testovací účty. Veřejná registrace a obnova hesla zatím nejsou součástí aplikace.
+- Pro napojení externích hlášení vybrat první zdroj, ověřit podmínky použití a připravit import. Tato funkce zatím není v aplikaci.
+
+## Deník změn
+
+- **29. 11. 2026** — Zachycena výchozí vývojová verze a založen tento přehled. Po každé změně aplikace uložené do vývojového repozitáře tu přibude datovaný popis toho, co se změnilo, jak jsme výsledek ověřili a co případně ještě zbývá.
