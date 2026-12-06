@@ -1,6 +1,8 @@
 # Stav projektu Ztratil–Našel
 
-Aktualizováno 29. 11. 2026. Přehled popisuje aktuální vývojovou verzi `ztratil_nasel_dev`. Tento repozitář slouží ke školnímu odevzdání a jeho kód se aktualizuje při schválení výstupu.
+Aktualizováno 6. 12. 2026. Přehled popisuje aktuální vývojovou verzi `ztratil_nasel_dev`. Tento repozitář slouží ke školnímu odevzdání a jeho kód se aktualizuje při schválení výstupu.
+
+Na výstupu 1 jsme pracovali během tří společných setkání. Změny jsme do Gitu uložili až při posledním setkání, proto je většina commitů z jednoho dne. Co každý z nás dělal a co jsme ověřili společně, je v samostatných soupisech. [Soupis Matouše](vystup-1-matous-masin.md) · [Soupis Štěpána](vystup-1-stepan-jurena.md)
 
 ## Deník změn
 
