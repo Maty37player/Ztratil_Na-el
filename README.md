@@ -1,8 +1,16 @@
 # Ztratil–Našel
 
-První funkční lokální demo české aplikace pro ztráty a nálezy. Next.js App Router, React, TypeScript, Tailwind CSS, Lucide a MapLibre GL JS. Bez účtů, backendu a placených klíčů.
+**[▶ Otevřít živou aplikaci](https://ztratilnaseldev.up.railway.app/)**
 
-## Instalace a spuštění
+Ztratil–Našel je školní webová aplikace pro hlášení ztrát a nálezů v Praze. Na [Nástěnce](https://ztratilnaseldev.up.railway.app/nastenka) si můžete bez přihlášení prohlédnout mapu, vyhledávání a filtry. K vyzkoušení formulářů a párování slouží dva testovací účty.
+
+## Výstup 1
+
+- [Matouš Mašín – formuláře, mapa a návod k ukázce](vystup-1-matous-masin.md)
+- [Štěpán Juřena – datový návrh a testy párování](vystup-1-stepan-jurena.md)
+- [Deník změn](progress.md) · [Školní vydání se zdrojovým kódem](https://github.com/Maty37player/Ztratil_Na-el/tree/vystup-1.1)
+
+## Instalace a spuštění lokálního dema
 
 Vyžaduje Node.js 20.9+ a npm. Ve složce projektu na Windows:
 
