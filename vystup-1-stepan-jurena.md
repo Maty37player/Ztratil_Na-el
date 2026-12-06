@@ -24,4 +24,4 @@
 | AirPods Pro 2. generace proti 3. generaci | Bez shody | Po úpravě bez shody v obou režimech v automatickém testu. |
 | Černý a červený batoh stejného typu | Bez shody | Po úpravě bez shody v obou režimech v automatickém testu. |
 
-Na [vývojovém commitu `22f199765c74738a6a0c5277de91909a018fea19`](https://github.com/Maty37player/ztratil_nasel_dev/commit/22f199765c74738a6a0c5277de91909a018fea19) prošly příkazy `npm.cmd run typecheck`, `npm.cmd run lint`, `npm.cmd test` (19 z 19 testů) a `npm.cmd run build`. Ověření v prohlížeči proběhlo na stejném commitu. Společnou ruční zkoušku obou členů evidujeme samostatně.
+U aplikace ze [školního vydání výstupu 1](https://github.com/Maty37player/Ztratil_Na-el/tree/vystup-1.2) prošly kontrola typů, lint, všech 19 automatických testů a produkční sestavení. Ověření v prohlížeči proběhlo na stejné verzi. Společnou ruční zkoušku obou členů evidujeme samostatně.

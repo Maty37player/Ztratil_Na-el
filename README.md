@@ -11,7 +11,7 @@
 
 - [Matouš Mašín](vystup-1-matous-masin.md) – formuláře, mapa, vysvětlení shod a návod k ukázce.
 - [Štěpán Juřena](vystup-1-stepan-jurena.md) – návrh dat, oprávnění a výsledky testů.
-- [Deník změn](progress.md) · [Zdrojový kód verze odevzdané pro výstup 1](https://github.com/Maty37player/Ztratil_Na-el/tree/vystup-1.1)
+- [Deník změn](progress.md) · [Školní vydání výstupu 1](https://github.com/Maty37player/Ztratil_Na-el/tree/vystup-1.2)
 
 Pokud si chcete aplikaci spustit na vlastním počítači, použijte [návod k ukázce](vystup-1-matous-masin.md#ukázka-na-jednom-počítači).
 
