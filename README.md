@@ -1,14 +1,15 @@
 # Ztratil–Našel
 
-**[▶ Otevřít živou aplikaci](https://ztratilnaseldev.up.railway.app/)**
-
-Ztratil–Našel je školní webová aplikace pro hlášení ztrát a nálezů v Praze. Na [Nástěnce](https://ztratilnaseldev.up.railway.app/nastenka) si můžete bez přihlášení prohlédnout mapu, vyhledávání a filtry. K vyzkoušení formulářů a párování slouží dva testovací účty.
-
 ## Výstup 1
 
-- [Matouš Mašín – formuláře, mapa a návod k ukázce](vystup-1-matous-masin.md)
-- [Štěpán Juřena – datový návrh a testy párování](vystup-1-stepan-jurena.md)
-- [Deník změn](progress.md) · [Školní vydání se zdrojovým kódem](https://github.com/Maty37player/Ztratil_Na-el/tree/vystup-1.1)
+1. **[Otevřít aplikaci Ztratil–Našel](https://ztratilnaseldev.up.railway.app/)** – živý web. Na Nástěnce si můžete bez přihlášení prohlédnout mapu ztrát a nálezů v Praze, vyhledávání a filtry.
+2. **[Zobrazit historii práce na GitHubu](https://github.com/Maty37player/Ztratil_Na-el/commits/main/)** – přehled commitů se změnami, daty a jejich autory.
+
+### Soupisy práce
+
+- [Matouš Mašín](vystup-1-matous-masin.md) – formuláře, mapa, vysvětlení shod a návod k ukázce.
+- [Štěpán Juřena](vystup-1-stepan-jurena.md) – návrh dat, oprávnění a výsledky testů.
+- [Deník změn](progress.md) · [Zdrojový kód verze odevzdané pro výstup 1](https://github.com/Maty37player/Ztratil_Na-el/tree/vystup-1.1)
 
 ## Instalace a spuštění lokálního dema
 
