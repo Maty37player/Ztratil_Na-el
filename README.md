@@ -11,23 +11,7 @@
 - [Štěpán Juřena](vystup-1-stepan-jurena.md) – návrh dat, oprávnění a výsledky testů.
 - [Deník změn](progress.md) · [Zdrojový kód verze odevzdané pro výstup 1](https://github.com/Maty37player/Ztratil_Na-el/tree/vystup-1.1)
 
-## Instalace a spuštění lokálního dema
-
-Vyžaduje Node.js 20.9+ a npm. Ve složce projektu na Windows:
-
-```powershell
-npm.cmd install
-npm.cmd run dev
-```
-
-Otevřete http://127.0.0.1:3000 (nebo port vypsaný serverem). Pro produkční režim:
-
-```powershell
-npm.cmd run build
-npm.cmd start
-```
-
-Kontroly: `npm.cmd run typecheck`, `npm.cmd run lint`, `npm.cmd test`, `npm.cmd run build`.
+Pokud si chcete aplikaci spustit na vlastním počítači, použijte [návod k ukázce](vystup-1-matous-masin.md#ukázka-na-jednom-počítači).
 
 ## Funkce a rychlý scénář
 
