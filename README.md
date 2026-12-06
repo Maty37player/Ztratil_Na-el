@@ -5,6 +5,8 @@
 1. **[Otevřít aplikaci Ztratil–Našel](https://ztratilnaseldev.up.railway.app/)** – živý web. Na Nástěnce si můžete bez přihlášení prohlédnout mapu ztrát a nálezů v Praze, vyhledávání a filtry.
 2. **[Zobrazit historii práce na GitHubu](https://github.com/Maty37player/Ztratil_Na-el/commits/main/)** – přehled commitů se změnami, daty a jejich autory.
 
+[Průvodce aplikací](pruvodce-aplikaci.md) ukazuje krok za krokem, jak zadat ztrátu a nález a zobrazit důvody shody.
+
 ### Soupisy práce
 
 - [Matouš Mašín](vystup-1-matous-masin.md) – formuláře, mapa, vysvětlení shod a návod k ukázce.
