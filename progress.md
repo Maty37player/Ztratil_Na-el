@@ -1,10 +1,12 @@
 # Stav projektu Ztratil–Našel
 
-Aktualizováno 6. 12. 2026. Přehled shrnuje stav a průběh práce na projektu Ztratil–Našel. Tento repozitář slouží ke školnímu odevzdání a jeho kód se aktualizuje při schválení výstupu.
+Aktualizováno 19. 12. 2026. Přehled shrnuje stav a průběh práce na projektu Ztratil–Našel (online beta na [reseek.app](https://reseek.app)). Tento repozitář slouží ke školnímu odevzdání a jeho kód se aktualizuje při schválení výstupu.
 
 Na výstupu 1 jsme pracovali během tří společných setkání. Změny jsme do Gitu uložili až při posledním setkání, proto je většina commitů z jednoho dne. Co každý z nás dělal a co jsme ověřili společně, je v samostatných soupisech. [Soupis Matouše](vystup-1-matous-masin.md) · [Soupis Štěpána](vystup-1-stepan-jurena.md)
 
 ## Deník změn
+
+- **19. 12. 2026** — Aplikaci jsme převedli na bezplatný cloudový provoz na **Vercel** a **Supabase (PostgreSQL + Auth)** a napojili vlastní doménu **`reseek.app`** přes Cloudflare DNS s automatickým HTTPS certifikátem (včetně přesměrování z `www.reseek.app`). Uživatelé se teď mohou sami registrovat, přihlašovat, odhlašovat a obnovit zapomenuté heslo; neveřejné poznávací detaily nálezů jsou v PostgreSQL oddělené v samostatné tabulce s databázovými právy (RLS). Ověřili jsme kontrolu typů, lint, všech 26 automatických testů, produkční sestavení i odpovědi živého webu (`/` , `/nastenka`, `/rozsirene-hledani`, `/obnova-hesla` a `/api/ztratil` v režimu Supabase). Zbývá vyzkoušet ostrý průchod registrace a předání dvěma novými účty na `reseek.app` a připravit podklady k odevzdání dalších výstupů.
 
 - **29. 11. 2026** — Do hlavní vývojové větve jsme sloučili nejprve výstup 1 s opravou párování rozdílných modelů a barev, potom výstup 2 s úpravami chatu a fotek. Railway teď nasazuje hlavní větev na stejné adrese. Prošlo všech 19 testů, kontrola typů, lint a sestavení. Na webu dál fungují oba testovací účty, uložený chat a zobrazení hlášení s fotkou i bez ní.
 
